@@ -12,21 +12,21 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+from dataclasses import dataclass
 import os
 from pathlib import Path
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, OpaqueFunction
+from launch_pal.arg_utils import LaunchArgumentsBase
 from launch_pal.arg_utils import read_launch_argument
+from launch_pal.robot_arguments import CommonArgs
 from launch_ros.actions import Node
 
 from moveit_configs_utils import MoveItConfigsBuilder
-from launch_pal.arg_utils import LaunchArgumentsBase
-from launch_pal.robot_arguments import CommonArgs
-from pal_sea_arm_description.pal_sea_arm_utils import get_pal_sea_arm_hw_suffix
 from pal_sea_arm_description.launch_arguments import SEAArmArgs
-from dataclasses import dataclass
+from pal_sea_arm_description.pal_sea_arm_utils import get_pal_sea_arm_hw_suffix
 
 
 @dataclass(frozen=True)
