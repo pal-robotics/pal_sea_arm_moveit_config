@@ -2,8 +2,8 @@
 Changelog for package pal_sea_arm_moveit_config
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.0.9 (2026-11-16)
+------------------
 * Add missing package.xml dependencies
   Also remove duplicate entry.
 * Fix linters
