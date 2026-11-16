@@ -2,6 +2,16 @@
 Changelog for package pal_sea_arm_moveit_config
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add missing package.xml dependencies
+  Also remove duplicate entry.
+* Fix linters
+  Also write pseudo_inverse_ridge_factor as 1.0e-4 so YAML parsers
+  that require a decimal point read it as a float.
+* Bump cmake_minimum_required to 3.10
+* Contributors: Andrew Hoelscher
+
 1.0.8 (2026-10-30)
 ------------------
 * restore changes about robuki
