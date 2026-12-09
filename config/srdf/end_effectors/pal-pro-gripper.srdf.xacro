@@ -12,6 +12,11 @@
             <link name="${name}_fingertip_right_link" />
             <joint name="${name}_finger_joint" />
         </group>
+        <!--Arm and gripper together, used to plan motions that move both-->
+        <group name="${arm}_${name}">
+            <group name="${arm}" />
+            <group name="${name}" />
+        </group>
         <!--PASSIVE JOINT: Purpose: this element is used to mark joints that are not actuated-->
         <passive_joint name="${name}_inner_finger_left_joint" />
         <passive_joint name="${name}_inner_finger_right_joint" />
