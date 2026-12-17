@@ -2,6 +2,15 @@
 Changelog for package pal_sea_arm_moveit_config
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add arm_gripper planning group for the pal-pro-gripper
+  Combine the arm and gripper groups so motions that move both the arm
+  and gripper_finger_joint can be planned, for example by play_motion2
+  when it computes approach trajectories.
+  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+* Contributors: Luca Marchionni
+
 1.0.9 (2026-11-16)
 ------------------
 * Add missing package.xml dependencies
